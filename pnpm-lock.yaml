@@ -236,17 +236,17 @@ importers:
         specifier: 0.50.1
         version: 0.50.1(supports-color@7.2.0)
       prettier:
-        specifier: 3.9.0
-        version: 3.9.0
+        specifier: 3.10.1
+        version: 3.10.1
       prettier-plugin-curly:
         specifier: 0.4.0
-        version: 0.4.0(prettier@3.9.0)
+        version: 0.4.0(prettier@3.10.1)
       prettier-plugin-packagejson:
         specifier: 3.0.0
-        version: 3.0.0(prettier@3.9.0)
+        version: 3.0.0(prettier@3.10.1)
       prettier-plugin-sh:
         specifier: 0.19.0
-        version: 0.19.0(prettier@3.9.0)
+        version: 0.19.0(prettier@3.10.1)
       react:
         specifier: 19.3.0
         version: 19.3.0
@@ -2189,8 +2189,8 @@ packages:
     peerDependencies:
       prettier: ^3.6.0
 
-  prettier@3.9.0:
-    resolution: {integrity: sha512-LjIqSIC5VYLzs9WedVmJ2ljNAGnU+DteIClbahu4L/DBeWjZ6iT/k1lAYyu9JUh+1xINxWadaPw/Pl63y/agAw==}
+  prettier@3.10.1:
+    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -4554,23 +4554,23 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-curly@0.4.0(prettier@3.9.0):
+  prettier-plugin-curly@0.4.0(prettier@3.10.1):
     dependencies:
-      prettier: 3.9.0
+      prettier: 3.10.1
 
-  prettier-plugin-packagejson@3.0.0(prettier@3.9.0):
+  prettier-plugin-packagejson@3.0.0(prettier@3.10.1):
     dependencies:
       sort-package-json: 3.6.0
     optionalDependencies:
-      prettier: 3.9.0
+      prettier: 3.10.1
 
-  prettier-plugin-sh@0.19.0(prettier@3.9.0):
+  prettier-plugin-sh@0.19.0(prettier@3.10.1):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
-      prettier: 3.9.0
+      prettier: 3.10.1
       sh-syntax: 0.6.0
 
-  prettier@3.9.0: {}
+  prettier@3.10.1: {}
 
   punycode.js@2.3.1: {}
 
